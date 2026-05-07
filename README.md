@@ -1,33 +1,41 @@
+# 🎓 EduTrack
 
+## Classroom & Student Management Portal
 
-🎓 EduTrack
+EduTrack is a Spring Boot backend application designed for classroom and student management. The project provides RESTful APIs for managing batch and course-related data using MongoDB as the database.
 
-**Classroom & Student Management Portal**
-
-EduTrack is a Spring Boot backend application for institute management.
-It provides RESTful APIs to manage batch/course data using MongoDB for persistence.
+This project demonstrates backend development concepts such as REST API creation, layered architecture, database integration, and CRUD operations using Spring Boot.
 
 ---
 
-🚀 Features
+# 🚀 Features
 
-* CRUD operations for batch entries
-* Spring Boot REST APIs
-* MongoDB integration
-* Layered architecture (Controller, Service, Repository, Entity)
+* CRUD operations for batch management
+* RESTful API development using Spring Boot
+* MongoDB database integration
+* Layered architecture implementation
+* Exception handling and validation
 * Tested using Postman
 
 ---
 
-🏗️ Architecture
+# 🏗️ Architecture
 
-```
-Client / Postman → Controller → Service → Repository → MongoDB
+```text id="q8w3kn"
+Client / Postman
+        ↓
+    Controller
+        ↓
+      Service
+        ↓
+    Repository
+        ↓
+     MongoDB
 ```
 
 ---
 
-🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 * Java
 * Spring Boot
@@ -37,22 +45,102 @@ Client / Postman → Controller → Service → Repository → MongoDB
 
 ---
 
-⚙️ Setup & Run
+# 📂 Project Structure
 
-1. Configure MongoDB in `application.properties`
-2. Run the project:
-
-   ```bash
-   mvn clean install
-   mvn spring-boot:run
-   ```
+```text id="c7n2vp"
+src/main/java
+│
+├── controller
+├── service
+├── repository
+├── entity
+└── main application class
+```
 
 ---
 
-📡 API Endpoints
+# ⚙️ Setup & Installation
 
-* POST `/addbatchentry`
-* GET `/getbatchentries`
-* PUT `/updatebatchentry/{id}`
-* DELETE `/deletebatchentry/{id}`
-* GET `/health` (planned)
+## 1️⃣ Clone Repository
+
+```bash id="r4m7xy"
+git clone <repository-url>
+```
+
+---
+
+## 2️⃣ Configure MongoDB
+
+Update `application.properties`
+
+```properties id="n6k3da"
+spring.data.mongodb.uri=mongodb://localhost:27017/edutrack
+```
+
+---
+
+## 3️⃣ Build Project
+
+```bash id="j5v1pe"
+mvn clean install
+```
+
+---
+
+## 4️⃣ Run Application
+
+```bash id="x9p2lo"
+mvn spring-boot:run
+```
+
+---
+
+# 📡 API Endpoints
+
+| Method | Endpoint                 | Description                     |
+| ------ | ------------------------ | ------------------------------- |
+| POST   | `/addbatchentry`         | Add new batch                   |
+| GET    | `/getbatchentries`       | Get all batch entries           |
+| PUT    | `/updatebatchentry/{id}` | Update batch entry              |
+| DELETE | `/deletebatchentry/{id}` | Delete batch entry              |
+| GET    | `/health`                | Health check endpoint (planned) |
+
+---
+
+# 🧠 Concepts Covered
+
+* REST API Development
+* Spring Boot Architecture
+* Dependency Injection
+* MongoDB Integration
+* CRUD Operations
+* Layered Architecture
+* Backend Development
+
+---
+
+# 🎯 Learning Outcomes
+
+* Hands-on experience with Spring Boot
+* Understanding RESTful web services
+* Integration with MongoDB database
+* Building scalable backend applications
+* API testing using Postman
+
+---
+
+# 📌 Future Improvements
+
+* JWT Authentication & Authorization
+* Swagger API Documentation
+* Docker Deployment
+* Role-based access control
+* Pagination & Filtering
+* Global Exception Handling
+* Frontend Integration
+
+---
+
+# 👨‍💻 Author
+
+Satyajeet Ghule
